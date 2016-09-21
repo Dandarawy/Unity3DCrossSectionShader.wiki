@@ -27,7 +27,7 @@ This shader divide the space into two partitions, the one under the plane will b
 <img align="right" src="https://dl.dropbox.com/s/6rpqrgamg5bc4of/ThreeAAPlanesExample.png?dl=0">
 
 *  ***ThreeAAPlanesBSP Shader***  
-This shader uses three planes to divide the space. All fragments above the three planes will be discarded other fragments will be rendered. The three planes are oriented with the Y-Z, X-Z and X-Y planes, you can control there positions only. 
+This shader uses three planes to divide the space. All fragments above the three planes will be discarded other fragments will be rendered. The three planes are oriented with the Y-Z, X-Z and X-Y planes, you can control their positions only. 
 
   1. Plane #1 represent Y-Z plane.   
 <img align="right" src="https://dl.dropbox.com/s/7i9rw5e3z5wlbhs/ThreeAAPlanesExample2.png?dl=0">
