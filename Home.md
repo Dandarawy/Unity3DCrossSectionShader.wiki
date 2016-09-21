@@ -9,8 +9,8 @@
 _**Download the unity package from unity [Asset Store](http://u3d.as/wma) (the link will be available soon).**_ 
 
 ### How to Use:
-*  ***OnePlaneBSP Shader***  
 <img align="right" src="https://dl.dropbox.com/s/8hrg8l1ga7uzbre/OnePlaneExampl.png?dl=0">
+*  ***OnePlaneBSP Shader***  
 This shader divide the space into two partitions, the one under the plane will be rendered, and the partition above the plane will be discarded.  
 
    The plane represented in the shader using:
